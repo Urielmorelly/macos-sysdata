@@ -532,3 +532,10 @@ Join our friendly community! We welcome all skill levels.
 | Mailing List | Announcements + deep dives | [Subscribe](https://groups.google.com/g/macos-sysdata-dev) |
 
 Please be respectful and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+
+## 🎨 Style Note
+Theme customization is supported.
+PR for UI improvement is highly welcome.
+## 📄 License
+MIT
