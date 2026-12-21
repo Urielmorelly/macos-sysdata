@@ -518,3 +518,17 @@ forking it for distribution needs written permission. Versions up to v0.3.7
 were MIT and stay MIT.
 
 Made by [@yigitech](https://x.com/yigitech).
+
+
+## Community
+
+Join our friendly community! We welcome all skill levels.
+
+| Channel | Purpose | Link |
+|---------|---------|------|
+| GitHub Discussions | General questions, ideas | [Join](https://github.com/Urielmorelly/macos-sysdata/discussions) |
+| Discord | Real-time chat | [Invite](https://discord.gg/macos-sysdata) |
+| Stack Overflow | Technical Q&A | [Tag: macos-sysdata](https://stackoverflow.com/questions/tagged/macos-sysdata) |
+| Mailing List | Announcements + deep dives | [Subscribe](https://groups.google.com/g/macos-sysdata-dev) |
+
+Please be respectful and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
